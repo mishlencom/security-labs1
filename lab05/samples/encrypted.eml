@@ -1,0 +1,15 @@
+From: Yevhenii Mikhieiev <yevhenii.mikhieiev@hneu.net>
+To: recipient@example.com
+Subject: =?utf-8?b?0JvQoDU6INGC0LXRgdGC0L7QstC40Lkg0LvQuNGB0YI=?=
+Date: Fri, 04 Dec 2026 18:54:10 +0000
+Message-ID: <179641045026.11312.7044898245191679502@hneu.net>
+X-Encryption: CHK1 (PBKDF2-SHA256 + SHA256-CTR + HMAC-SHA256)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+-----BEGIN CHK1 MESSAGE-----
+Q0hLMXB2a+PKhwNQBL+z1irsII88JDZtAusKxi95hQoRfNAjS/JFNF6FVUFw/nrW
+8SsGrpZq/WBj/CnTBruYpZXiHrTNSUF9S3zQsmbz4iMeFuJ9dGN8okhFxZ0tjChY
+mZ2gxCrrFHvJ27z5Mpsrlg==
+-----END CHK1 MESSAGE-----
